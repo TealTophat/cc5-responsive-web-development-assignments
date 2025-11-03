@@ -1,0 +1,350 @@
+
+body{
+    margin: 150px;
+    background-color: #e9e9e9;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+main {
+    width: 80%;
+    padding: 10%;
+    background: white;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    color: lightcoral;
+}
+
+h1, h2, h3{
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: left;
+    padding: 5px;
+}
+
+h1{
+    font-size: 600%;
+    margin: 0px;
+}
+
+h2, h3{
+    font-size: 200%;
+}
+
+footer{
+    background-color: #14181d;
+    color:#e9e9e9;
+    padding: 10px;
+}
+
+.introparagraph{
+    font-size: 150%;
+}
+
+.maintext{
+    height: 900px;      
+    width: auto;  
+    column-count: 3;
+    column-gap: 2%;       
+    column-fill: auto;   
+    overflow: hidden;
+    margin: 50px auto; 
+}
+
+.maintext h3:first-child {
+    margin: 0px;
+}
+
+.maintext p {
+    margin: 30px 0px;
+}
+
+.featuredalbum {
+    grid-area: featuredalbum;
+    width: 100%;
+    height: auto;
+}
+
+.album1 {
+    grid-area: album1;
+}
+
+.album2 {
+    grid-area: album2;
+}
+
+.album3 {
+    grid-area: album3;
+}
+
+.album4 {
+    grid-area: album4;
+}
+
+.albums{
+    max-width: 100%;
+    display: grid;
+    grid-template-areas: 
+        "featuredalbum featuredalbum album1 album2"
+        "featuredalbum featuredalbum album3 album4";
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.albums img{
+    display: block;
+}
+
+.authorheading{
+    text-align: center;
+}
+
+.authortext {
+    width: 90%;
+    text-align: center;
+    grid-area: authortext;
+}
+
+.authorpfp {
+    grid-area: authorpfp;
+}
+
+.authorpfp img {
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.profile {
+    max-width: 100%;
+    display: grid;
+    grid-template-areas: 
+        "authortext authortext authorpfp";
+    padding: 25px;
+}
+
+.logo{
+    width: 200px;
+    height: 200px;
+}
+
+@media (max-width: 1280px) {
+    .maintext {
+        height: 950px;
+    }
+}
+
+@media (max-width: 1180px) {
+    .maintext {
+        height: 1000px;
+    }
+}
+
+@media (max-width: 1110px) {
+    .maintext {
+        height: 1150px;
+    }
+}
+
+/*VW: Tablet*/
+@media(min-width: 720px) and (max-width: 1023px){
+    body{
+        margin: 30px;
+    }
+
+    h1, h2, h3{
+        text-align: center;
+    }
+
+    h1{
+        font-size: 200%;
+    }
+
+    ul{
+        gap: 35px;
+        padding: 35px;
+    }
+
+    .maintext {
+        column-count: 1;
+        height: auto;
+    }
+
+    .maintext {
+        margin: 30px 30px;
+    }
+
+    .albums {
+        grid-template-areas: 
+            "album1 album2"
+            "album3 album4";
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .featuredalbum {
+        display: none;
+    }
+
+    .profile {
+        grid-template-areas: 
+            "authortext authorpfp";
+    }
+
+    .authorheading{
+        text-align: left;
+    }
+
+    .authortext {
+        text-align: left;
+    } 
+
+    .authorpfp img {
+        width: 80px;
+        height: auto;
+        margin-left: 50px;
+    }
+
+
+
+}
+
+/*VW: Large Mobile*/
+@media(min-width: 540px) and (max-width: 719px){
+    body{
+        margin: 20px;
+    }
+
+    h1, h2, h3{
+        text-align: center;
+    }
+    
+    h1{
+        font-size: 200%;
+    }
+
+    ul{
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .maintext {
+        column-count: 1;
+        line-height: 5.5em;
+        height: auto;
+    }
+
+    .maintext p {
+        margin: 20px 20px;
+    }
+
+    .albums {
+        grid-template-areas: 
+            "album1"
+            "album2"
+            "album4"
+            "album3";
+        grid-template-columns: 1fr;
+    }
+
+    .featuredalbum {
+        display: none;
+    }
+
+    .profile {
+        grid-template-areas: 
+            "authorpfp"
+            "authortext";
+        grid-template-columns: 1fr;
+    }
+
+    .authorpfp{
+        width: 80px;
+        justify-self: center;
+        margin: auto;
+    }
+
+    .authortext {
+        text-align: left;
+    } 
+
+    
+}
+
+/*VW: Small mobile*/
+@media(min-width: 360px) and (max-width: 539px){
+    body{
+        margin: 12px;
+    }
+
+    h1, h2, h3{
+        text-align: center;
+    }
+
+    h1{
+        font-size: 200%;
+    }
+
+    ul{
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .maintext {
+        column-count: 1;
+        line-height: 5.5em;
+        height: auto;
+    }
+
+    .maintext p {
+        margin: 12px 12px;
+    }
+
+    .albums {
+        grid-template-areas: 
+            "album1"
+            "album2"
+            "album4"
+            "album3";
+        grid-template-columns: 1fr;
+    }
+
+    .featuredalbum {
+        display: none;
+    }
+
+    .profile {
+        grid-template-areas: 
+            "authorpfp"
+            "authortext";
+        grid-template-columns: 1fr;
+    }
+
+    .authorpfp{
+        width: 80px;
+        justify-self: center;
+        margin: auto;
+    }
+
+    .authortext {
+        text-align: left;
+    } 
+
+    
+
+}
+
+
+
+
+
